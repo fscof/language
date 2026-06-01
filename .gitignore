@@ -1,2 +1,4 @@
-db/vocabulary.db
+db/*.db
+db/*.db-shm
+db/*.db-wal
 Gemfile.lock
