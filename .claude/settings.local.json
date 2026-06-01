@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ruby *)",
+      "Bash(bundle install *)",
+      "Bash(rbenv versions *)",
+      "Bash(brew list *)",
+      "Bash(brew install *)",
+      "Bash(bundle exec *)",
+      "Bash(gem --version)",
+      "Bash(openssl version *)",
+      "Bash(curl -I https://rubygems.org)",
+      "Read(//opt/homebrew/etc/ca-certificates/**)",
+      "Read(//opt/homebrew/etc/openssl@3/certs/**)",
+      "Bash(openssl s_client -connect rubygems.org:443)",
+      "Bash(brew info *)",
+      "Bash(otool -L /opt/homebrew/Cellar/ruby/4.0.5/lib/libruby.4.0.dylib)",
+      "Bash(xargs otool -L)",
+      "Bash(curl -s -X POST http://localhost:4567/words -H 'Content-Type: application/json' -d '{\"words\":[{\"spanish\":\"hablar\",\"english\":\"to speak\",\"source_page\":\"5\"},{\"spanish\":\"correr\",\"english\":\"to run\",\"source_page\":\"5\"}]}')"
+    ]
+  }
+}

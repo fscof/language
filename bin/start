@@ -1,0 +1,8 @@
+#!/bin/sh
+set -e
+
+# Ensure the data directory exists (Fly volume mount)
+mkdir -p "$(dirname "${DATABASE_PATH:-db/vocabulary.db}")"
+
+bundle exec rake db:migrate
+exec bundle exec ruby app.rb -o 0.0.0.0 -p "${PORT:-8080}"
